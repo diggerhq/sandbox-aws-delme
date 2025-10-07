@@ -59,3 +59,4 @@ resource "aws_dynamodb_table" "DiggerDynamoDBLockTable" {
     type = "S"
   }
 }
+
